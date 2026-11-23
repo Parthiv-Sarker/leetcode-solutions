@@ -15,13 +15,13 @@
 
 ## LeetCode
 
-- **Submission ID:** 2129741310
-- **Runtime:** 10 ms
-- **Runtime Percentile:** 26.34%
-- **Memory:** 42.1 MB
-- **Memory Percentile:** 52.55%
+- **Submission ID:** 2201739948
+- **Runtime:** 0 ms
+- **Runtime Percentile:** 100.00%
+- **Memory:** 41.5 MB
+- **Memory Percentile:** 73.09%
 
-[View Submission](https://leetcode.com/problems/fibonacci-number/submissions/2129741310/)
+[View Submission](https://leetcode.com/problems/fibonacci-number/submissions/2201739948/)
 
 ## Solution
 
