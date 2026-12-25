@@ -14,13 +14,13 @@
 
 ## LeetCode
 
-- **Submission ID:** 2212886490
+- **Submission ID:** 2224570327
 - **Runtime:** 2 ms
-- **Runtime Percentile:** 98.72%
-- **Memory:** 48.1 MB
-- **Memory Percentile:** 33.50%
+- **Runtime Percentile:** 98.89%
+- **Memory:** 47.8 MB
+- **Memory Percentile:** 76.43%
 
-[View Submission](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/2212886490/)
+[View Submission](https://leetcode.com/problems/two-sum-ii-input-array-is-sorted/submissions/2224570327/)
 
 ## Solution
 
